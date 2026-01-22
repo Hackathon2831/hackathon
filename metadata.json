@@ -1,0 +1,8 @@
+{
+  "name": "AcademiaConnect",
+  "description": "A comprehensive digital mentorship platform for higher education connecting students with alumni and offering AI-powered career coaching.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
